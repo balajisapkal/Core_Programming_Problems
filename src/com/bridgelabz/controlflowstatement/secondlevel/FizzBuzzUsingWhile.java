@@ -1,0 +1,22 @@
+package com.bridgelabz.controlflowstatement.secondlevel;
+
+public class FizzBuzzUsingWhile {
+    public static void main(String[] args) {
+        // print the words base on condition
+        int i= 0;
+        while(i<=20)
+        {
+            if( i % 3 == 0 && i % 5 == 0)
+            {
+                System.out.println("FizzBuzz");
+            } else if (i % 3 == 0) {
+                System.out.println("Fizz");
+            } else if (i % 5 == 0) {
+                System.out.println("Buzz");
+            }else {
+                System.out.println(i);
+            }
+            i++;
+        }
+    }
+}
